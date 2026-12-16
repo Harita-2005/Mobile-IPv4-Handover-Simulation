@@ -1,0 +1,35 @@
+========================================
+   MOBILE IPv4 HANDOVER SIMULATION
+========================================
+
+Initial State:
+MN Location    : Home Network
+Home Address : 192.168.1.10
+Registration : Local
+
+Agent Discovery:
+MN detected FA1
+Foreign Network : Foreign Network 1
+
+Care-of Address:
+CoA          : 10.0.1.10
+
+Registration:
+MN -> FA1 -> HA
+Mobility Binding : 192.168.1.10 -> 10.0.1.10
+Registration   : Successful
+
+Data Transmission:
+CN -> HA -> IP-in-IP Tunnel -> FA1 -> MN
+
+Handover:
+Foreign Network 1 -> Foreign Network 2
+New Agent      : FA2
+New CoA        : 10.0.2.10
+
+Re-registration:
+MN -> FA2 -> HA
+Updated Binding : 192.168.1.10 -> 10.0.2.10
+Handover Status : Successful
+
+=======================================
